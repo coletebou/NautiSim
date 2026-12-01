@@ -23,7 +23,7 @@ _These plots are produced by the simulator itself (`pnpm validation-report`); se
 
 ## Quickstart
 
-Requirements: Node 22.13 or newer and pnpm (via `corepack enable`).
+Requirements: Node 22.13 or newer and pnpm 12 (via `corepack enable`; any pnpm 9.7 or newer also switches itself to the 12.25.1 pinned in `package.json`).
 
 ```sh
 git clone https://github.com/coletebou/NautiSim.git
